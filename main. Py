@@ -1,8 +1,8 @@
-
 import telebot
 
-TOKEN = "9146080381:AAFLtzaJntyH46dRUPkA5borTNie-jg4zUU" 
-bot = @majood_numbers_bot
+TOKEN = "Your token was replaced with a new one. You can use this token to access HTTP API:
+9146080381:AAEuK1R3lhI66C57atTD-ZY0g-Nff2TVtsQ" 
+bot = telebot.TeleBot(TOKEN)
 
 @bot.message_handler(commands=['start'])
 def start(message):
