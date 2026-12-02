@@ -1,0 +1,11 @@
+
+import telebot
+
+TOKEN = "9146080381:AAFLtzaJntyH46dRUPkA5borTNie-jg4zUU" 
+bot = @majood_numbers_bot
+
+@bot.message_handler(commands=['start'])
+def start(message):
+    bot.reply_to(message, "اهلا مجود، البوت شغال ✅")
+
+bot.polling()
